@@ -1,0 +1,20 @@
+pnpm-workspace.yaml
+  h_e494102df73193 1-4
+package.json
+  h_e494102df73193 1-3
+.gitignore
+  h_e494102df73193 1-21
+package-lock.json
+  h_e494102df73193 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "69efd12141eb984b42b293c44afb01653f72ba3100fcc28cda9fbb0277b668a5",
+  "prompts": {},
+  "humans": {
+    "h_e494102df73193": {
+      "author": "Martin Petr <martinpetrnp@gmail.com>"
+    }
+  }
+}
