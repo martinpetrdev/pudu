@@ -1,0 +1,21 @@
+# Turborepo
+.turbo/
+
+# Packages
+node_modules/
+.pnpm-store/
+
+# Environment files
+.env
+.env.*
+configuration.json
+
+# EAS build tool
+/.eas-build/
+/eas-out/
+
+# Prisma client
+**/src/generated/
+
+# Dist and build outputs
+dist/
